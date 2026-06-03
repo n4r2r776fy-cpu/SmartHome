@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SmartHomeSimulator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e0158f7fcd1740372a0d010edd257c4db70767c1")]
 [assembly: System.Reflection.AssemblyProductAttribute("SmartHomeSimulator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SmartHomeSimulator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -31,3 +31,4 @@ D:\IoT Simulator\SmartHome\SmartHomeSimulator\obj\Debug\net9.0\refint\SmartHomeS
 D:\IoT Simulator\SmartHome\SmartHomeSimulator\obj\Debug\net9.0\SmartHomeSimulator.pdb
 D:\IoT Simulator\SmartHome\SmartHomeSimulator\obj\Debug\net9.0\SmartHomeSimulator.genruntimeconfig.cache
 D:\IoT Simulator\SmartHome\SmartHomeSimulator\obj\Debug\net9.0\ref\SmartHomeSimulator.dll
+D:\IoT Simulator\SmartHome\SmartHomeSimulator\obj\Debug\net9.0\SmartHomeSimulator.sourcelink.json
